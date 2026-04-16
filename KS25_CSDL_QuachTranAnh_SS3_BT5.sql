@@ -16,7 +16,11 @@ addedDate datetime default (current_date())
 insert into cartItems (userId, productId, quantity)
 values
 (1,1,1);
-select * from cartItems;
+select userId, cartId, quantity, addedDate from cartItems;
+-- + quantity
+update cartItems
+set quantity  = quantity+ 1
+where productId = 1;
 update cartItems
 set quantity = 5
 where productId = 1;
