@@ -1,0 +1,23 @@
+/*
+Khi khách hàng nhập số lượng âm có thể kiểm tra bằng lệnh check ->
+không cho nhập liệu
+Với sản phẩm đã có sẵn -> tăng số lượng sản phẩm
+
+*/
+create database ss3bai5;
+use ss3bai5;
+create table cartItems(
+cartId int primary key auto_increment,
+userId int,
+productId int,
+quantity int,
+addedDate datetime default (current_date())
+);
+insert into cartItems (userId, productId, quantity)
+values
+(1,1,1);
+select * from cartItems;
+update cartItems
+set quantity = 5
+where productId = 1;
+delete from cartItems where productId = 1;
